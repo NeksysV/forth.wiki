@@ -1,1 +1,1 @@
-Welcome to the forthprog wiki!
+# Welcome to the forth wiki!
